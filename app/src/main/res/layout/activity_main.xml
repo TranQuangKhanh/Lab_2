@@ -1,0 +1,285 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#71D6E8"
+    tools:context=".MainActivity">
+
+    <!-- Nội dung chính -->
+    <LinearLayout
+        android:id="@+id/startContent"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="92dp"
+        android:gravity="center_horizontal"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/tvTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="FlappyBird"
+            android:textColor="#FFFFFF"
+            android:textSize="30sp"
+            android:textStyle="bold"
+            android:shadowColor="#666666"
+            android:shadowDx="3"
+            android:shadowDy="3"
+            android:shadowRadius="0" />
+
+        <ImageView
+            android:id="@+id/imgProfile"
+            android:layout_width="52dp"
+            android:layout_height="52dp"
+            android:layout_marginTop="14dp"
+            android:background="#FFFFFF"
+            android:padding="2dp"
+            android:scaleType="centerCrop"
+            android:src="@drawable/profile" />
+
+
+        <ImageView
+            android:id="@+id/imgBirdPreview"
+            android:layout_width="72dp"
+            android:layout_height="72dp"
+            android:layout_marginTop="18dp"
+            android:src="@drawable/ic_bird_preview"
+            android:scaleType="fitCenter"
+            android:contentDescription="Bird Preview" />
+
+
+        <ImageButton
+            android:id="@+id/btnPlay"
+            android:layout_width="84dp"
+            android:layout_height="56dp"
+            android:layout_marginTop="12dp"
+            android:background="@drawable/bg_play_button"
+            android:contentDescription="Play"
+            android:padding="8dp"
+            android:scaleType="center"
+            android:src="@drawable/ic_play_triangle" />
+
+        <TextView
+            android:id="@+id/tvHint"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:text="Tap Play to Start"
+            android:textColor="#F6FFFB"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:shadowColor="#5E5E5E"
+            android:shadowDx="2"
+            android:shadowDy="2"
+            android:shadowRadius="0" />
+    </LinearLayout>
+
+    <!-- Cảnh nền dưới -->
+    <LinearLayout
+        android:id="@+id/bottomScene"
+        android:layout_width="match_parent"
+        android:layout_height="240dp"
+        android:layout_alignParentBottom="true"
+        android:orientation="vertical">
+
+        <View
+            android:id="@+id/cloudBand"
+            android:layout_width="match_parent"
+            android:layout_height="42dp"
+            android:background="@drawable/bg_cloud_band" />
+
+        <LinearLayout
+            android:id="@+id/cityContainer"
+            android:layout_width="match_parent"
+            android:layout_height="66dp"
+            android:background="#DDE9DD"
+            android:gravity="bottom"
+            android:orientation="horizontal"
+            android:paddingStart="4dp"
+            android:paddingEnd="4dp">
+
+            <View
+                android:layout_width="8dp"
+                android:layout_height="20dp"
+                android:layout_marginEnd="2dp"
+                android:background="#B7CEC0" />
+
+            <View
+                android:layout_width="12dp"
+                android:layout_height="32dp"
+                android:layout_marginEnd="2dp"
+                android:background="#C4D8CB" />
+
+            <View
+                android:layout_width="10dp"
+                android:layout_height="24dp"
+                android:layout_marginEnd="2dp"
+                android:background="#B7CEC0" />
+
+            <View
+                android:layout_width="16dp"
+                android:layout_height="44dp"
+                android:layout_marginEnd="2dp"
+                android:background="#D0DED4" />
+
+            <View
+                android:layout_width="9dp"
+                android:layout_height="22dp"
+                android:layout_marginEnd="2dp"
+                android:background="#B7CEC0" />
+
+            <View
+                android:layout_width="13dp"
+                android:layout_height="34dp"
+                android:layout_marginEnd="2dp"
+                android:background="#C4D8CB" />
+
+            <View
+                android:layout_width="10dp"
+                android:layout_height="24dp"
+                android:layout_marginEnd="2dp"
+                android:background="#B7CEC0" />
+
+            <View
+                android:layout_width="18dp"
+                android:layout_height="48dp"
+                android:layout_marginEnd="2dp"
+                android:background="#D3E3D7" />
+
+            <View
+                android:layout_width="11dp"
+                android:layout_height="26dp"
+                android:layout_marginEnd="2dp"
+                android:background="#C4D8CB" />
+
+            <View
+                android:layout_width="15dp"
+                android:layout_height="38dp"
+                android:layout_marginEnd="2dp"
+                android:background="#BFD5C8" />
+
+            <View
+                android:layout_width="9dp"
+                android:layout_height="22dp"
+                android:layout_marginEnd="2dp"
+                android:background="#B7CEC0" />
+
+            <View
+                android:layout_width="14dp"
+                android:layout_height="36dp"
+                android:layout_marginEnd="2dp"
+                android:background="#D0DED4" />
+
+            <View
+                android:layout_width="10dp"
+                android:layout_height="24dp"
+                android:layout_marginEnd="2dp"
+                android:background="#B7CEC0" />
+
+            <View
+                android:layout_width="16dp"
+                android:layout_height="40dp"
+                android:layout_marginEnd="2dp"
+                android:background="#C4D8CB" />
+
+            <View
+                android:layout_width="8dp"
+                android:layout_height="20dp"
+                android:layout_marginEnd="2dp"
+                android:background="#B7CEC0" />
+
+            <View
+                android:layout_width="14dp"
+                android:layout_height="37dp"
+                android:layout_marginEnd="2dp"
+                android:background="#D3E3D7" />
+
+            <View
+                android:layout_width="11dp"
+                android:layout_height="27dp"
+                android:layout_marginEnd="2dp"
+                android:background="#C4D8CB" />
+
+            <View
+                android:layout_width="15dp"
+                android:layout_height="41dp"
+                android:layout_marginEnd="2dp"
+                android:background="#BFD5C8" />
+
+            <View
+                android:layout_width="9dp"
+                android:layout_height="22dp"
+                android:layout_marginEnd="2dp"
+                android:background="#B7CEC0" />
+
+            <View
+                android:layout_width="13dp"
+                android:layout_height="33dp"
+                android:layout_marginEnd="2dp"
+                android:background="#C4D8CB" />
+
+            <View
+                android:layout_width="10dp"
+                android:layout_height="24dp"
+                android:layout_marginEnd="2dp"
+                android:background="#B7CEC0" />
+
+            <View
+                android:layout_width="17dp"
+                android:layout_height="45dp"
+                android:layout_marginEnd="2dp"
+                android:background="#D0DED4" />
+
+            <View
+                android:layout_width="9dp"
+                android:layout_height="22dp"
+                android:layout_marginEnd="2dp"
+                android:background="#B7CEC0" />
+
+            <View
+                android:layout_width="14dp"
+                android:layout_height="35dp"
+                android:layout_marginEnd="2dp"
+                android:background="#D3E3D7" />
+
+            <View
+                android:layout_width="10dp"
+                android:layout_height="24dp"
+                android:layout_marginEnd="2dp"
+                android:background="#B7CEC0" />
+
+            <View
+                android:layout_width="16dp"
+                android:layout_height="42dp"
+                android:layout_marginEnd="2dp"
+                android:background="#C4D8CB" />
+
+            <View
+                android:layout_width="8dp"
+                android:layout_height="20dp"
+                android:layout_marginEnd="2dp"
+                android:background="#B7CEC0" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/groundBand"
+            android:layout_width="match_parent"
+            android:layout_height="132dp"
+            android:background="#63DB63"
+            android:orientation="vertical">
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="6dp"
+                android:background="#86C83D" />
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:background="#63DB63" />
+        </LinearLayout>
+    </LinearLayout>
+
+</RelativeLayout>

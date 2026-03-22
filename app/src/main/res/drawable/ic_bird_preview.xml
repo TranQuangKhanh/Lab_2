@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="72dp"
+    android:height="72dp"
+    android:viewportWidth="72"
+    android:viewportHeight="72">
+
+    <!-- đuôi -->
+    <path
+        android:fillColor="#E59F1F"
+        android:pathData="M16,38 L5,30 L8,42 Z" />
+
+    <!-- thân chim -->
+    <path
+        android:fillColor="#FFD93B"
+        android:pathData="M36,14
+                          C22,14 12,24 12,36
+                          C12,49 22,58 36,58
+                          C49,58 60,49 60,36
+                          C60,24 49,14 36,14 Z" />
+
+    <!-- cánh -->
+    <!-- cánh chuẩn flappy bird -->
+    <path
+        android:fillColor="#F5B82E"
+        android:pathData="M20,36
+                      L14,40
+                      L16,48
+                      L22,46
+                      C25,44 26,40 23,37 Z" />
+    <!-- mắt trắng -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M43,24
+                          C47,24 50,27 50,31
+                          C50,35 47,38 43,38
+                          C39,38 36,35 36,31
+                          C36,27 39,24 43,24 Z" />
+
+    <!-- con ngươi -->
+    <path
+        android:fillColor="#222222"
+        android:pathData="M44,28
+                          C46,28 47.5,29.5 47.5,31.5
+                          C47.5,33.5 46,35 44,35
+                          C42,35 40.5,33.5 40.5,31.5
+                          C40.5,29.5 42,28 44,28 Z" />
+
+    <!-- mỏ tam giác -->
+    <path
+        android:fillColor="#FF8C2A"
+        android:pathData="M56,32 L68,37 L55,44 Z" />
+
+</vector>
